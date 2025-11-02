@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 1</title>
+
+  <!-- Font per il titolo -->
+  <link href="https://fonts.googleapis.com/css2?family=Honk&display=swap" rel="stylesheet">
+
+  <!-- css bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+    integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- css custom -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <nav class="container-fluid">
+    <div class="row barra bg-dark justify-content-evenly">
+      <div class="col text-light d-flex align-items-center justify-content-center">
+        Catalogo
+      </div>
+      <div class="col text-light d-flex align-items-center justify-content-center">
+        Film in uscita
+      </div>
+      <div class="col text-light d-flex align-items-center justify-content-center">
+        Forum
+      </div>
+      <div class="col text-light d-flex align-items-center justify-content-center">
+        Contatti
+      </div>
+    </div>
+  </nav>
+
+  <!-- header -->
+  <header>
+    <div class="intestazione">
+      <img src="./media/il_1588xN.6369486108_pfny.jpg" alt="Patchwork Locandine" class="locandina">
+      <h1 class="titolo text-center">HERO SECTION</h1>
+    </div>
+  </header>
+
+  <!-- blocco main: sezione e articoli -->
+  <main class="container blocco">
+    <section class="row sezione justify-content-center align-items-start">
+
+      <h2>Film consigliati della settimana</h2>
+
+      <article class="col-12 col-md-3 articolo">
+        <a href="https://https://www.rottentomatoes.com/m/mission_impossible_dead_reckoning_part_one">
+          <img src="/media/mimp.jpg" alt="Locandina dead reckoning"></a>
+        <h3>Mission Impossible - Dead Reckoning parte 1</h3>
+        <p>USA, 2023 | Una nuova arma minaccia l'umanità, e il destino del pianeta è appeso a un filo. Ethan si lancia
+          in una frenetica corsa contro il tempo per trovarla e disinnescarla, impedendo una catastrofe globale.</p>
+      </article>
+
+      <article class="col-12 col-md-3 articolo">
+        <a href="https://www.rottentomatoes.com/m/jason_bourne">
+          <img src="/media/jborne.jpg" alt="Locandina jason bourne"></a>
+        <h3>Jason Bourne</h3>
+        <p>USA, 2016 | Jason Bourne, il più letale ex agente della Cia, è costretto a uscire fuori dall'ombra</p>
+      </article>
+
+      <article class="col-12 col-md-3 articolo">
+        <a href="https://www.rottentomatoes.com/m/last_action_hero">
+          <img src="/media/last.jpg" alt="Locandina last action hero"></a>
+        <h3>Last Action Hero</h3>
+        <p>USA, 1993 | Un ragazzino di nome Danny è fanatico di Arnold Schwarzenegger e finisce per magia in un film del
+          suo eroe.</p>
+      </article>
+
+      <article class="col-12 col-md-3 articolo">
+        <a href="https://www.rottentomatoes.com/m/goldfinger">
+          <img src="/media/007.jpg" alt="Locandina james bond"></a>
+        <h3>007 - Missione Goldfinger</h3>
+        <p>USA, 1964 | L'agente 007 viene incaricato di smascherare i loschi traffici sull'oro dello spietato
+          Goldfinger.</p>
+      </article>
+
+    </section>
+  </main>
+
+  <section class="iscrizione container bg-primary">
+    <p>Vuoi unirti a noi? Compila il form</p>
+
+    <!-- form -->
+    <form>
+      <div class="row form">
+        <div class="col">
+          <label for="nome" class="d-block">Nome:</label>
+          <input type="text" id="nome" name="nome">
+        </div>
+        <div class="col">
+          <label for="cognome" class="d-block">Cognome:</label>
+          <input type="text" id="cognome" name="cognome">
+        </div>
+        <div class="col">
+          <label for="email" class="d-block">Email:</label>
+          <input type="email" name="email" id="email">
+        </div>
+        <div class="col">
+          <label for="password" class="d-block">Password:</label>
+          <input type="password" name="password" id="password">
+        </div>
+        <div class="col-12 mt-2">
+          <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#banner">
+            Invia
+          </button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <!-- footer -->
+  <footer class="foot bg-dark">
+    <p>HACKADEMY Cinema blog</p>
+    <p>via Tal dei tali 1</p>
+    <p>P.IVA 0123456789</p>
+    <p><i class="bi bi-whatsapp"></i> +39 333 33.33.333</p>
+    <p><i class="bi bi-facebook"></i> <a href="#" target="_blank">Facebook Hack</a></p>
+
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal fade" id="banner" tabindex="-1" aria-labelledby="bannerLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="bannerLabel">Info</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          I tuoi dati sono stati inviati con successo!
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
